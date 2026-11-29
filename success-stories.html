@@ -201,8 +201,8 @@ document.addEventListener('click',function(e){
 <div class="ph">
   <div class="inn">
     <span class="hl">Consulting · Success Stories</span>
-    <h1>From field data<br>to <em>decisions</em></h1>
-    <p>How we turn inspections, models and watershed data into clear, prioritized answers for agencies, operators and water-positive programs.</p>
+    <h1>Models that explain<br>the <em>problem</em></h1>
+    <p>We use hydrologic models and watershed analysis to find out why water systems behave the way they do. That way, owners can fix causes and credit water benefits that hold up.</p>
     <div class="page-tabs">
       <a href="capabilities.html" class="ptab">Capabilities</a>
       <a href="industries.html" class="ptab">Industries We Serve</a>
@@ -216,57 +216,62 @@ document.addEventListener('click',function(e){
   <div class="inn">
     <div class="lbl">Use Cases</div>
     <h2 class="stitle">Recent success stories</h2>
-    <p class="ssub">Two recent engagements: one in the field, one at the watershed scale.</p>
+    <p class="ssub">Two recent engagements: a drain-network model for a site and a source-basin analysis for a watershed.</p>
 
     <div class="cs-jump">
-      <a href="#culpeper"><span class="k">Stormwater · Federal</span><span class="t">Culpeper National Cemetery: vault servicing and drainage assessment</span></a>
-      <a href="#chester-county"><span class="k">Water-Positive · Data Centers</span><span class="t">Basin-matched water offset screening for a proposed data center</span></a>
+      <a href="#culpeper"><span class="k">Stormwater Modeling · Federal</span><span class="t">Culpeper National Cemetery: modeling the causes of recurring sediment</span></a>
+      <a href="#chester-county"><span class="k">Watershed Analysis · Data Centers</span><span class="t">Basin-matched water offset screening for a proposed data center</span></a>
     </div>
 
     <!-- ── CASE 1: CULPEPER ── -->
     <article class="cs" id="culpeper">
       <div class="cs-hero">
-        <img src="assets/cs-culpeper-crew.jpg" alt="Vacuum truck servicing a stormwater filter vault at Culpeper National Cemetery">
+        <img src="assets/cs-culpeper-blocka.jpg" alt="Stormwater model inputs for Block A at Culpeper National Cemetery: impervious and pervious areas, channels, culverts, pipes and flow direction">
         <div class="cs-hd">
-          <div class="k">Stormwater Infrastructure · November 2026</div>
-          <h3>Culpeper National Cemetery stormwater vault inspection and drainage assessment</h3>
-          <p>For the U.S. Department of Veterans Affairs, National Cemetery Administration, BlueCredit teamed with AllGreen Solutions to service the cemetery's filter vaults. We then traced why sediment keeps coming back.</p>
-          <div class="cs-meta"><span>Culpeper, VA</span><span>U.S. Dept. of Veterans Affairs</span><span>With AllGreen Solutions (prime)</span></div>
+          <div class="k">Stormwater Modeling · November 2026</div>
+          <h3>Culpeper National Cemetery: a stormwater model that explains recurring sediment</h3>
+          <p>The site had no drainage report on file and sediment kept coming back after every cleaning. We modeled the full drain network with EPA SWMM, from field-mapped pipes and channels. The model shows where the sediment settles and why.</p>
+          <div class="cs-meta"><span>Culpeper, VA</span><span>U.S. Dept. of Veterans Affairs</span><span>EPA SWMM · BlueCredit Hydro &amp; Flow</span></div>
         </div>
       </div>
       <div class="cs-stats">
-        <div class="cs-stat"><b>4</b><span>BayFilter vaults inspected, cleaned and documented before and after</span></div>
-        <div class="cs-stat"><b>~30 ac</b><span>across two drainage systems mapped and modeled with EPA SWMM</span></div>
-        <div class="cs-stat"><b>12</b><span>prioritized actions, each with a fix and a timeline</span></div>
-        <div class="cs-stat"><b>2 days</b><span>from site visit to delivered field report</span></div>
+        <div class="cs-stat"><b>30 ac</b><span>across two drainage systems modeled, from inlets and vaults to outfalls</span></div>
+        <div class="cs-stat"><b>2.0 ft</b><span>of modeled backwater at a vault inflow structure in a 10-year storm</span></div>
+        <div class="cs-stat"><b>365,000 gal</b><span>of 10-year runoff that cannot enter the southern system's only inlet</span></div>
+        <div class="cs-stat"><b>1 ft → 2.5 ft</b><span>road culvert size (assumed 1 ft, to be field-verified) the model shows is needed to pass the 10-year storm</span></div>
       </div>
       <div class="cs-body">
         <div>
-          <h4>Challenge</h4>
-          <p>Sediment kept building up in the vaults, pipes and outfalls. There was no stormwater drainage report on file. Cleaning alone treated the symptoms, and no one knew where the sediment was coming from.</p>
+          <h4>Building the model</h4>
+          <ul>
+            <li>Mapped flow direction, pipe connections and inverts in the field, since no drainage report existed</li>
+            <li>BlueCredit Hydro: runoff from each drainage area, using impervious and pervious cover and design storms</li>
+            <li>BlueCredit Flow: hydraulics for the full network of inlets, filter vaults with internal weirs, pipes, culverts and grassed channels</li>
+          </ul>
         </div>
         <div>
-          <h4>Approach</h4>
+          <h4>What the model found</h4>
           <ul>
-            <li>Walked both systems to confirm flow direction, pipe connections and invert depths</li>
-            <li>Photographed every structure before and after cleaning, and sampled sediment for disposal testing</li>
-            <li>Built a stormwater model of the full network (inlets, vaults, pipes, culverts and channels) using field-mapped data</li>
+            <li><strong>Backwater as a settling pond.</strong> A vault's weir backs water into its inflow structure, so road grit drops out there.</li>
+            <li><strong>A channel that traps sediment.</strong> Below the town outfall, flow slows to about 2.1 ft/s and unfiltered off-site sediment settles out.</li>
+            <li><strong>Bypass and a flat pipe.</strong> About 2.2 cfs spills past the largest vault, and the downstream line is too flat to carry sediment.</li>
+            <li><strong>Undersized structures.</strong> A road culvert ponds about 139,000 gallons, and one yard inlet serves 12.7 acres.</li>
           </ul>
         </div>
         <div>
           <h4>Outcome</h4>
           <ul>
-            <li>Found the root causes: backwater settling at a vault inflow, a pipe run too flat to carry sediment, unfiltered off-site flow, and soil from the maintenance yard</li>
-            <li>Flagged a vault access cover as a crew-safety risk and specified a hinged-hatch replacement</li>
-            <li>Delivered a ranked action plan that separates quick fixes from capital items to budget for</li>
+            <li>Recommendations that fix causes, not symptoms: a sediment forebay and a plunge pool where the model shows sediment collecting, a surveyed pipe re-grade, and a culvert upsize</li>
+            <li>12 ranked actions that separate quick fixes from capital items to budget for</li>
+            <li>A model the client can rerun once the town's inflow and the surveyed grades are measured</li>
           </ul>
         </div>
       </div>
       <div class="cs-fig">
-        <figure><img src="assets/cs-culpeper-bfv4.jpg" alt="Filter vault before and after cleaning"><figcaption>One of the filter vaults before and after cleaning. Each structure was documented the same way.</figcaption></figure>
-        <figure><img class="contain" src="assets/cs-culpeper-sediment.jpg" alt="Drainage map showing where sediment collects"><figcaption>Model-informed map of where sediment collects in the northern drainage system and why.</figcaption></figure>
+        <figure><img class="contain" src="assets/cs-culpeper-sediment.jpg" alt="Model-identified sediment and stress points in drainage area B-1"><figcaption>Drainage area B-1: numbered places where the model shows sediment collecting or the system under strain.</figcaption></figure>
+        <figure><img src="assets/cs-culpeper-blockb.jpg" alt="Block B drainage area model with the inlet, vault and outfall"><figcaption>Drainage area B-2: one inlet serves 12.7 acres, and the model shows the vault treats only about a quarter of the flow reaching it in large storms.</figcaption></figure>
       </div>
-      <div class="cs-tools"><strong>Tools:</strong> EPA SWMM · BlueCredit Hydro (runoff by drainage area) · BlueCredit Flow (full drain-network hydraulics) · field inspection and invert survey</div>
+      <div class="cs-tools"><strong>Models &amp; tools:</strong> EPA SWMM · BlueCredit Hydro (runoff by drainage area) · BlueCredit Flow (full drain-network hydraulics) · field-mapped pipes and inverts · design storms (2- and 10-year)</div>
     </article>
 
     <!-- ── CASE 2: CHESTER COUNTY ── -->
@@ -274,16 +279,16 @@ document.addEventListener('click',function(e){
       <div class="cs-hero">
         <img src="assets/cs-malvern-atlas.jpg" alt="BlueCredit Atlas map of HUC-8 watershed boundaries near Malvern, PA">
         <div class="cs-hd">
-          <div class="k">Water-Positive Programs · August 2026</div>
+          <div class="k">Watershed &amp; Offset Modeling · August 2026</div>
           <h3>Basin-matched water offset screening for a proposed data center</h3>
-          <p>We ran a preliminary assessment for a proposed data center near Malvern, in Chester County, PA. The question: where would water savings actually offset the facility's use?</p>
-          <div class="cs-meta"><span>Chester County, PA</span><span>Data center water offsets</span><span>Preliminary assessment</span></div>
+          <p>For a proposed data center near Malvern, in Chester County, PA, we used BlueCredit Atlas to trace its water supply to the source basin. We then modeled the volumetric benefit of a candidate offset project under VWBA 2.0.</p>
+          <div class="cs-meta"><span>Chester County, PA</span><span>BlueCredit Atlas · VWBA 2.0</span><span>Preliminary assessment</span></div>
         </div>
       </div>
       <div class="cs-stats">
         <div class="cs-stat"><b>7</b><span>candidate leak-detection sites screened by watershed, utility and distance</span></div>
         <div class="cs-stat"><b>2</b><span>HUC-8 basins separated: the site's drainage basin and its water source basin</span></div>
-        <div class="cs-stat"><b>~9.5M</b><span>gallons per year of verifiable water benefit from a representative 1,050-device project</span></div>
+        <div class="cs-stat"><b>~9.5M</b><span>gallons per year of modeled water benefit for a 1,050-device project (about 9,060 gal per device)</span></div>
         <div class="cs-stat"><b>~$48K</b><span>indicative annualized project cost (CAPEX amortized plus OPEX)</span></div>
       </div>
       <div class="cs-body">
@@ -316,7 +321,7 @@ document.addEventListener('click',function(e){
           <p style="font-size:.95rem;color:var(--gray-700);line-height:1.8;">Checking the source basin before siting keeps a project from crediting savings in the wrong watershed. Here, the wrong watershed was the one the data center sits in. Volumes and the supply arrangement are confirmed against permitting and utility records before any credit is minted.</p>
         </figure>
       </div>
-      <div class="cs-tools"><strong>Tools:</strong> BlueCredit Atlas · USGS HUC-8 watersheds · EPA water system service areas · NWI wetlands · VWBA 2.0 (patent pending) · LeakAlertor metered leak detection</div>
+      <div class="cs-tools"><strong>Models &amp; tools:</strong> BlueCredit Atlas · USGS HUC-8 watersheds · EPA water system service areas · NWI wetlands · VWBA 2.0 (patent pending) · LeakAlertor metered leak detection</div>
     </article>
 
     <div class="cs-cta">
