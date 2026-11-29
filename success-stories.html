@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Success Stories — BlueCredit Water Consulting</title>
+<meta name="description" content="BlueCredit success stories: stormwater vault assessment at Culpeper National Cemetery and basin-matched water offset screening for a proposed data center.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --navy:#0A1F3C;--blue-dk:#0C3468;--blue:#1252A3;--blue-md:#1A6BCC;--blue-lt:#2E8EE6;
+  --sky:#D6E8F8;--sky-lt:#EBF4FD;
+  --gray-900:#1C1C1E;--gray-700:#3A3A3C;--gray-500:#636366;
+  --gray-100:#E5E5EA;--gray-50:#F2F2F7;
+  --ff-d:"Playfair Display",Georgia,serif;--ff-b:"Inter",system-ui,sans-serif;
+}
+html{scroll-behavior:smooth;}
+body{font-family:var(--ff-b);color:var(--gray-900);background:#fff;line-height:1.6;}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;height:68px;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:0 4rem;background:rgba(255,255,255,.97);border-bottom:1px solid var(--gray-100);}
+.n-logo{display:flex;align-items:center;text-decoration:none;}
+.n-logo img{height:34px;width:auto;}
+.n-links{display:flex;align-items:center;gap:2.5rem;}
+.n-links>a{font-size:.85rem;font-weight:500;color:var(--gray-700);text-decoration:none;transition:color .2s;}
+.n-links>a:hover,.n-links>a.act{color:var(--blue);}
+.n-drop{position:relative;}
+.n-btn{display:inline-flex;align-items:center;gap:5px;background:none;border:none;
+       font-family:var(--ff-b);font-size:.85rem;font-weight:500;color:var(--gray-700);
+       cursor:pointer;padding:0;transition:color .2s;}
+.n-btn:hover,.n-btn.act{color:var(--blue);}
+.n-btn svg{transition:transform .25s;}
+.n-drop.open .n-btn{color:var(--blue);}
+.n-drop.open .n-btn svg{transform:rotate(180deg);}
+.n-menu{display:none;position:absolute;top:calc(100% + 10px);left:0;
+        min-width:210px;background:#fff;border:1px solid var(--gray-100);
+        border-radius:12px;padding:5px;
+        box-shadow:0 8px 30px rgba(10,31,60,.15);z-index:999;}
+.n-drop.open .n-menu{display:block;}
+.n-menu a{display:block;padding:10px 14px;border-radius:8px;font-size:.85rem;
+          color:var(--gray-700);text-decoration:none;white-space:nowrap;
+          transition:background .15s,color .15s;}
+.n-menu a:hover,.n-menu a.act{background:var(--sky-lt);color:var(--blue-dk);}
+.n-cta{display:inline-flex;align-items:center;gap:6px;background:var(--blue);
+       color:#fff!important;padding:9px 22px;border-radius:8px;font-weight:600;
+       font-size:.85rem;text-decoration:none;transition:background .2s;}
+.n-cta:hover{background:var(--blue-dk)!important;}
+
+/* ── LAYOUT ── */
+.pw{padding-top:68px;}
+section{padding:80px 4rem;}
+.inn{max-width:1200px;margin:0 auto;}
+.lbl{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.14em;
+     text-transform:uppercase;color:var(--blue-md);margin-bottom:.6rem;}
+.stitle{font-family:var(--ff-d);font-size:clamp(1.8rem,2.8vw,2.5rem);font-weight:700;
+        color:var(--navy);line-height:1.18;margin-bottom:.75rem;letter-spacing:-.02em;}
+.ssub{font-size:.95rem;color:var(--gray-500);max-width:600px;line-height:1.8;margin-bottom:3rem;}
+
+/* ── PAGE HERO ── */
+.ph{background:var(--navy);padding:110px 4rem 80px;position:relative;overflow:hidden;}
+.ph::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse 60% 80% at 85% 50%,rgba(30,107,204,.38) 0%,transparent 70%),
+             radial-gradient(ellipse 40% 60% at 15% 80%,rgba(12,52,104,.5) 0%,transparent 65%);}
+.ph .inn{position:relative;}
+.hl{display:block;font-size:.68rem;font-weight:700;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--blue-lt);margin-bottom:1.25rem;}
+.ph h1{font-family:var(--ff-d);font-size:clamp(2.2rem,3.8vw,3.4rem);font-weight:700;
+       color:#fff;line-height:1.12;letter-spacing:-.025em;margin-bottom:1.1rem;}
+.ph h1 em{font-style:italic;color:#7EC8F5;}
+.ph p{font-size:1rem;color:rgba(255,255,255,.65);max-width:580px;line-height:1.8;}
+.page-tabs{display:flex;gap:2px;background:rgba(255,255,255,.08);
+           border:1px solid rgba(255,255,255,.15);border-radius:12px;
+           padding:4px;width:fit-content;margin-top:2rem;}
+.ptab{padding:9px 22px;border-radius:9px;font-size:.85rem;font-weight:500;
+      color:rgba(255,255,255,.65);text-decoration:none;transition:all .2s;}
+.ptab:hover{color:#fff;background:rgba(255,255,255,.08);}
+.ptab.act{background:#fff;color:var(--navy);font-weight:600;}
+
+/* ── BUTTONS ── */
+.bw{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--navy);
+    padding:13px 28px;border-radius:10px;font-weight:700;font-size:.9rem;
+    text-decoration:none;margin-top:2rem;transition:background .2s;}
+.bw:hover{background:var(--sky-lt);}
+.bb{display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:#fff;
+    padding:11px 24px;border-radius:9px;font-weight:600;font-size:.85rem;
+    text-decoration:none;border:none;cursor:pointer;font-family:var(--ff-b);transition:background .2s;}
+.bb:hover{background:var(--blue-dk);}
+
+/* ── FOOTER ── */
+footer{background:var(--navy);color:rgba(255,255,255,.5);padding:60px 4rem 36px;}
+.fg{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;
+    gap:3rem;padding-bottom:3rem;margin-bottom:2.5rem;border-bottom:1px solid rgba(255,255,255,.08);}
+.fb img{height:32px;margin-bottom:1rem;}
+.fb p{font-size:.83rem;line-height:1.75;max-width:280px;}
+.fc h4{font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+       color:rgba(255,255,255,.35);margin-bottom:1rem;}
+.fc ul{list-style:none;}
+.fc li{margin-bottom:.55rem;}
+.fc a{font-size:.83rem;color:rgba(255,255,255,.45);text-decoration:none;transition:color .2s;}
+.fc a:hover{color:#fff;}
+.fbot{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;
+      align-items:center;font-size:.78rem;color:rgba(255,255,255,.25);}
+.fs{display:flex;gap:1.5rem;}
+.fs a{color:rgba(255,255,255,.3);font-size:.78rem;text-decoration:none;transition:color .2s;}
+.fs a:hover{color:#fff;}
+</style>
+<style>
+/* ── SUCCESS STORIES ── */
+.cs-jump{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:3.5rem;}
+.cs-jump a{flex:1 1 320px;display:block;padding:1.25rem 1.5rem;border:1px solid var(--gray-100);border-radius:14px;
+           text-decoration:none;transition:border-color .2s,background .2s;}
+.cs-jump a:hover{border-color:var(--blue-lt);background:var(--sky-lt);}
+.cs-jump .k{font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue-md);}
+.cs-jump .t{display:block;font-weight:600;color:var(--navy);margin-top:.3rem;line-height:1.4;}
+.cs{border:1px solid var(--gray-100);border-radius:20px;overflow:hidden;margin-bottom:4rem;scroll-margin-top:90px;}
+.cs-hero{display:grid;grid-template-columns:1.1fr 1fr;background:var(--navy);}
+.cs-hero img{width:100%;height:100%;min-height:340px;object-fit:cover;display:block;}
+.cs-hd{padding:2.5rem 2.75rem;display:flex;flex-direction:column;justify-content:center;}
+.cs-hd .k{font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-lt);margin-bottom:.8rem;}
+.cs-hd h3{font-family:var(--ff-d);font-size:clamp(1.5rem,2.2vw,2rem);font-weight:700;color:#fff;line-height:1.2;margin-bottom:1rem;letter-spacing:-.01em;}
+.cs-hd p{font-size:.9rem;color:rgba(255,255,255,.68);line-height:1.75;}
+.cs-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.25rem;}
+.cs-meta span{font-size:.7rem;font-weight:600;padding:4px 11px;border-radius:100px;background:rgba(255,255,255,.1);color:#cfe6fb;}
+.cs-stats{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--gray-100);}
+.cs-stat{padding:1.5rem 1.75rem;border-right:1px solid var(--gray-100);}
+.cs-stat:last-child{border-right:none;}
+.cs-stat b{display:block;font-family:var(--ff-d);font-size:1.9rem;color:var(--blue);line-height:1.1;}
+.cs-stat span{font-size:.78rem;color:var(--gray-500);line-height:1.5;display:block;margin-top:.3rem;}
+.cs-body{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;padding:2.5rem 2.75rem;}
+.cs-body h4{font-size:.73rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:.6rem;}
+.cs-body p,.cs-body li{font-size:.86rem;color:var(--gray-700);line-height:1.75;}
+.cs-body ul{padding-left:1.1rem;}
+.cs-body li{margin-bottom:.4rem;}
+.cs-fig{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;padding:0 2.75rem 2.5rem;}
+.cs-fig figure{background:var(--gray-50);border-radius:12px;overflow:hidden;}
+.cs-fig img{width:100%;height:280px;object-fit:cover;display:block;}
+.cs-fig img.contain{object-fit:contain;background:#fff;}
+.cs-fig figcaption{font-size:.76rem;color:var(--gray-500);padding:.7rem .95rem;line-height:1.55;}
+.cs-tools{padding:1.25rem 2.75rem;background:var(--sky-lt);font-size:.8rem;color:var(--blue-dk);}
+.cs-tools strong{font-weight:700;}
+.cs-cta{background:var(--sky-lt);border-radius:20px;padding:3rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap;}
+.cs-cta h3{font-family:var(--ff-d);font-size:1.6rem;color:var(--navy);margin-bottom:.4rem;}
+.cs-cta p{font-size:.9rem;color:var(--gray-500);max-width:560px;}
+@media(max-width:900px){
+  nav{padding:0 1.25rem;} .n-links{gap:1.1rem;} section,.ph{padding-left:1.25rem;padding-right:1.25rem;}
+  .cs-hero,.cs-body,.cs-fig{grid-template-columns:1fr;}
+  .cs-stats{grid-template-columns:1fr 1fr;}
+  .cs-stat:nth-child(2){border-right:none;} .cs-stat:nth-child(-n+2){border-bottom:1px solid var(--gray-100);}
+  .cs-hd,.cs-body{padding:2rem 1.5rem;} .cs-fig,.cs-tools{padding-left:1.5rem;padding-right:1.5rem;}
+  .fg{grid-template-columns:1fr 1fr;}
+}
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="n-logo"><img src="assets/logo.png" alt="BlueCredit"></a>
+  <div class="n-links">
+    <a href="index.html">Home</a>
+    <div class="n-drop" id="nd-consulting">
+      <button class="n-btn act" onclick="navToggle('consulting')">Consulting
+        <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l4 4 4-4"/></svg>
+      </button>
+      <div class="n-menu">
+        <a href="capabilities.html">Capabilities</a>
+        <a href="industries.html">Industries We Serve</a>
+        <a href="past-performance.html">Past Performance</a>
+        <a href="success-stories.html" class="act">Success Stories</a>
+      </div>
+    </div>
+    <div class="n-drop" id="nd-collaborate">
+      <button class="n-btn" onclick="navToggle('collaborate')">Collaborate
+        <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l4 4 4-4"/></svg>
+      </button>
+      <div class="n-menu">
+        <a href="partnerships.html">Partnerships</a>
+        <a href="investors.html">Investors</a>
+        <a href="careers.html">Careers</a>
+      </div>
+    </div>
+    <a href="partnerships.html#contact" class="n-cta">Contact Us</a>
+  </div>
+</nav>
+<script>
+function navToggle(id){
+  ['consulting','collaborate'].forEach(function(n){
+    var el=document.getElementById('nd-'+n);
+    if(el){ el.classList[n===id?'toggle':'remove']('open'); }
+  });
+}
+document.addEventListener('click',function(e){
+  if(!e.target.closest('.n-drop')){
+    document.querySelectorAll('.n-drop').forEach(function(el){el.classList.remove('open');});
+  }
+});
+</script>
+<div class="pw">
+
+<div class="ph">
+  <div class="inn">
+    <span class="hl">Consulting · Success Stories</span>
+    <h1>Models that explain<br>the <em>problem</em></h1>
+    <p>We use hydrologic models and watershed analysis to find out why water systems behave the way they do. That way, owners can fix causes and credit water benefits that hold up.</p>
+    <div class="page-tabs">
+      <a href="capabilities.html" class="ptab">Capabilities</a>
+      <a href="industries.html" class="ptab">Industries We Serve</a>
+      <a href="past-performance.html" class="ptab">Past Performance</a>
+      <a href="success-stories.html" class="ptab act">Success Stories</a>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="inn">
+    <div class="lbl">Use Cases</div>
+    <h2 class="stitle">Recent success stories</h2>
+    <p class="ssub">Two recent engagements: a drain-network model for a site and a source-basin analysis for a watershed.</p>
+
+    <div class="cs-jump">
+      <a href="#culpeper"><span class="k">Stormwater Modeling · Federal</span><span class="t">Culpeper National Cemetery: modeling the causes of recurring sediment</span></a>
+      <a href="#chester-county"><span class="k">Watershed Analysis · Data Centers</span><span class="t">Basin-matched water offset screening for a proposed data center</span></a>
+    </div>
+
+    <!-- ── CASE 1: CULPEPER ── -->
+    <article class="cs" id="culpeper">
+      <div class="cs-hero">
+        <img src="assets/cs-culpeper-blocka.jpg" alt="Stormwater model inputs for Block A at Culpeper National Cemetery: impervious and pervious areas, channels, culverts, pipes and flow direction">
+        <div class="cs-hd">
+          <div class="k">Stormwater Modeling · November 2026</div>
+          <h3>Culpeper National Cemetery: a stormwater model that explains recurring sediment</h3>
+          <p>The site had no drainage report on file and sediment kept coming back after every cleaning. We modeled the full drain network with EPA SWMM, from field-mapped pipes and channels. The model shows where the sediment settles and why.</p>
+          <div class="cs-meta"><span>Culpeper, VA</span><span>U.S. Dept. of Veterans Affairs</span><span>EPA SWMM · BlueCredit Hydro &amp; Flow</span></div>
+        </div>
+      </div>
+      <div class="cs-stats">
+        <div class="cs-stat"><b>30 ac</b><span>across two drainage systems modeled, from inlets and vaults to outfalls</span></div>
+        <div class="cs-stat"><b>2.0 ft</b><span>of modeled backwater at a vault inflow structure in a 10-year storm</span></div>
+        <div class="cs-stat"><b>365,000 gal</b><span>of 10-year runoff that cannot enter the southern system's only inlet</span></div>
+        <div class="cs-stat"><b>1 ft → 2.5 ft</b><span>road culvert size (assumed 1 ft, to be field-verified) the model shows is needed to pass the 10-year storm</span></div>
+      </div>
+      <div class="cs-body">
+        <div>
+          <h4>Building the model</h4>
+          <ul>
+            <li>Mapped flow direction, pipe connections and inverts in the field, since no drainage report existed</li>
+            <li>BlueCredit Hydro: runoff from each drainage area, using impervious and pervious cover and design storms</li>
+            <li>BlueCredit Flow: hydraulics for the full network of inlets, filter vaults with internal weirs, pipes, culverts and grassed channels</li>
+          </ul>
+        </div>
+        <div>
+          <h4>What the model found</h4>
+          <ul>
+            <li><strong>Backwater as a settling pond.</strong> A vault's weir backs water into its inflow structure, so road grit drops out there.</li>
+            <li><strong>A channel that traps sediment.</strong> Below the town outfall, flow slows to about 2.1 ft/s and unfiltered off-site sediment settles out.</li>
+            <li><strong>Bypass and a flat pipe.</strong> About 2.2 cfs spills past the largest vault, and the downstream line is too flat to carry sediment.</li>
+            <li><strong>Undersized structures.</strong> A road culvert ponds about 139,000 gallons, and one yard inlet serves 12.7 acres.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Outcome</h4>
+          <ul>
+            <li>Recommendations that fix causes, not symptoms: a sediment forebay and a plunge pool where the model shows sediment collecting, a surveyed pipe re-grade, and a culvert upsize</li>
+            <li>12 ranked actions that separate quick fixes from capital items to budget for</li>
+            <li>A model the client can rerun once the town's inflow and the surveyed grades are measured</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cs-fig">
+        <figure><img class="contain" src="assets/cs-culpeper-sediment.jpg" alt="Model-identified sediment and stress points in drainage area B-1"><figcaption>Drainage area B-1: numbered places where the model shows sediment collecting or the system under strain.</figcaption></figure>
+        <figure><img src="assets/cs-culpeper-blockb.jpg" alt="Block B drainage area model with the inlet, vault and outfall"><figcaption>Drainage area B-2: one inlet serves 12.7 acres, and the model shows the vault treats only about a quarter of the flow reaching it in large storms.</figcaption></figure>
+      </div>
+      <div class="cs-tools"><strong>Models &amp; tools:</strong> EPA SWMM · BlueCredit Hydro (runoff by drainage area) · BlueCredit Flow (full drain-network hydraulics) · field-mapped pipes and inverts · design storms (2- and 10-year)</div>
+    </article>
+
+    <!-- ── CASE 2: CHESTER COUNTY ── -->
+    <article class="cs" id="chester-county">
+      <div class="cs-hero">
+        <img src="assets/cs-malvern-atlas.jpg" alt="BlueCredit Atlas map of HUC-8 watershed boundaries near Malvern, PA">
+        <div class="cs-hd">
+          <div class="k">Watershed &amp; Offset Modeling · August 2026</div>
+          <h3>Basin-matched water offset screening for a proposed data center</h3>
+          <p>For a proposed data center near Malvern, in Chester County, PA, we used BlueCredit Atlas to trace its water supply to the source basin. We then modeled the volumetric benefit of a candidate offset project under VWBA 2.0.</p>
+          <div class="cs-meta"><span>Chester County, PA</span><span>BlueCredit Atlas · VWBA 2.0</span><span>Preliminary assessment</span></div>
+        </div>
+      </div>
+      <div class="cs-stats">
+        <div class="cs-stat"><b>7</b><span>candidate leak-detection sites screened by watershed, utility and distance</span></div>
+        <div class="cs-stat"><b>2</b><span>HUC-8 basins separated: the site's drainage basin and its water source basin</span></div>
+        <div class="cs-stat"><b>~9.5M</b><span>gallons per year of modeled water benefit for a 1,050-device project (about 9,060 gal per device)</span></div>
+        <div class="cs-stat"><b>~$48K</b><span>indicative annualized project cost (CAPEX amortized plus OPEX)</span></div>
+      </div>
+      <div class="cs-body">
+        <div>
+          <h4>Challenge</h4>
+          <p>The site drains to the Brandywine-Christina basin. Under the developer's stated plan, though, its water would come from the Pickering Creek intake in the Schuylkill basin. A credible offset has to return water to the basin the facility actually draws from, not just the closest one.</p>
+        </div>
+        <div>
+          <h4>Approach</h4>
+          <ul>
+            <li>Traced the stated source of supply back to its intake and HUC-8 basin</li>
+            <li>Mapped utility service areas, watersheds, wetlands and rivers in BlueCredit Atlas</li>
+            <li>Screened seven candidate buildings by basin, serving utility (PWSID) and population served</li>
+            <li>Sized a metered toilet leak-detection program, with budget, under the VWBA 2.0 methodology</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Outcome</h4>
+          <ul>
+            <li>Changed the siting result: six of the seven sites were closer but outside the source basin. Only the Phoenixville site matched the Schuylkill supply.</li>
+            <li>Gave the buyer a clear rule for siting projects: prioritize same-source-basin properties to keep the offset defensible</li>
+            <li>Produced an indicative cost of about $5,100 per million gallons per year of verified benefit</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cs-fig">
+        <figure><img class="contain" src="assets/cs-malvern-sites.jpg" alt="Map of the water source and candidate leak-detection sites"><figcaption>The stated water source, the supply line and seven candidate sites. Only Phoenixville (green) shares the Schuylkill source basin.</figcaption></figure>
+        <figure style="display:flex;flex-direction:column;justify-content:center;padding:1.75rem;">
+          <div class="lbl" style="margin-bottom:.5rem">Why it matters</div>
+          <p style="font-size:.95rem;color:var(--gray-700);line-height:1.8;">Checking the source basin before siting keeps a project from crediting savings in the wrong watershed. Here, the wrong watershed was the one the data center sits in. Volumes and the supply arrangement are confirmed against permitting and utility records before any credit is minted.</p>
+        </figure>
+      </div>
+      <div class="cs-tools"><strong>Models &amp; tools:</strong> BlueCredit Atlas · USGS HUC-8 watersheds · EPA water system service areas · NWI wetlands · VWBA 2.0 (patent pending) · LeakAlertor metered leak detection</div>
+    </article>
+
+    <div class="cs-cta">
+      <div>
+        <h3>Have a similar problem?</h3>
+        <p>Recurring sediment, an untested drainage system, or a water-positive target that needs to hold up to scrutiny: we can scope it with you.</p>
+      </div>
+      <a href="partnerships.html#contact" class="bb">Start a conversation →</a>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="fg">
+    <div class="fb"><img src="assets/logo.png" alt="BlueCredit">
+      <p>Science-based water sustainability, engineering, and digital water management services for public agencies, utilities, and industrial operators.</p>
+      <p style="margin-top:.75rem;font-size:.78rem;color:rgba(255,255,255,.3)">2523 Windbreak Dr., Suite #A · Alexandria, VA 22306</p>
+    </div>
+    <div class="fc"><h4>Consulting</h4><ul>
+      <li><a href="capabilities.html">Capabilities</a></li>
+      <li><a href="industries.html">Industries We Serve</a></li>
+      <li><a href="past-performance.html">Past Performance</a></li>
+      <li><a href="success-stories.html">Success Stories</a></li>
+      <li><a href="assets/capability_statement.pdf" target="_blank">Capability Statement</a></li>
+    </ul></div>
+    <div class="fc"><h4>Collaborate</h4><ul>
+      <li><a href="partnerships.html">Partnerships</a></li>
+      <li><a href="investors.html">Investors</a></li>
+      <li><a href="careers.html">Careers</a></li>
+      <li><a href="partnerships.html#contact">Contact Us</a></li>
+    </ul></div>
+    <div class="fc"><h4>Contact</h4><ul>
+      <li><a href="mailto:barasa@bluecredits.org">barasa@bluecredits.org</a></li>
+      <li><a href="tel:4074142871">407.414.2871</a></li>
+      <li><a href="mailto:anwar@bluecredits.org">anwar@bluecredits.org</a></li>
+      <li><a href="tel:2024000510">202.400.0510</a></li>
+    </ul></div>
+  </div>
+  <div class="fbot">
+    <span>© 2025 BlueCredit Inc. All rights reserved.</span>
+    <div class="fs">
+      <a href="https://x.com/BlueCreditInc" target="_blank">X / Twitter</a>
+      <a href="https://www.linkedin.com/company/bluecredits" target="_blank">LinkedIn</a>
+      <a href="http://bluecredits.org" target="_blank">bluecredits.org</a>
+    </div>
+  </div>
+</footer>
+</div>
+</body>
+</html>
